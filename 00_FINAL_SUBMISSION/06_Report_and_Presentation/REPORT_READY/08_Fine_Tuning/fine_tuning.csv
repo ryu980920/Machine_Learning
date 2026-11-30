@@ -1,0 +1,7 @@
+model,stage,correct,total,accuracy_pct
+SVC Combined,11/26 baseline,1199,1280,93.671875
+SVC Combined,C2_G2,1209,1280,94.453125
+SVC Combined,geometry005_SW15,1215,1280,94.921875
+KNN Combined,baseline,1182,1280,92.34375
+KNN Combined,PCA160,1183,1280,92.421875
+KNN Combined,Adaptive K7,1185,1280,92.578125

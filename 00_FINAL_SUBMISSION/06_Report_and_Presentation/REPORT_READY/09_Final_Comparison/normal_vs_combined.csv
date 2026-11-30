@@ -1,0 +1,6 @@
+model,normal_accuracy_pct,combined_accuracy_pct,delta_pp,additional_correct
+MLP,87.421875,87.5,0.078125,1
+SVC,89.21875,94.921875,5.703125,73
+KNN,90.703125,92.578125,1.875,24
+HistGD,88.125,90.3125,2.1875,28
+Extra Trees,85.15625,87.03125,1.875,24

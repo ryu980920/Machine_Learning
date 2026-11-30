@@ -1,0 +1,83 @@
+{
+  "source_commit": "464b94ae5350ab4d187713c0581ccb4046933303",
+  "hub_commit": "31bcd21cd16ac43d0adcf2390f10ac8b304a8ab1",
+  "workflow_run": 46343247597,
+  "workflow_conclusion": "success",
+  "original_files": 4849,
+  "unique_git_blobs": 3986,
+  "duplicate_paths": 863,
+  "historical_extra_trees_files": 170,
+  "original_files_unchanged_except_root_readme": true,
+  "hub_files_at_packaging": 534,
+  "report_evidence_index": 3975,
+  "public_npz_hashes_verified": 6,
+  "private_validation_hash_verified": true,
+  "private_validation_shape": [
+    1280,
+    28,
+    28
+  ],
+  "private_validation_each_class": 80,
+  "team_model_checkpoints_verified": 10,
+  "synthetic_smoke_models_passed": 10,
+  "synthetic_images_per_model": 3,
+  "private_data_uploaded_to_public_repo": false,
+  "public_archives": [
+    {
+      "file": "01_Datasets_PUBLIC.zip",
+      "bytes": 24223149,
+      "sha256": "f03deb40f8bdc4f17cca21e427f91b91b40436758d855b93ba1039f48836c2e7",
+      "zip_entries": 19,
+      "artifact_id": 15342897186
+    },
+    {
+      "file": "02_Research_Notebooks.zip",
+      "bytes": 3242888,
+      "sha256": "321ace6aeae8ec3ed84541d04e8615f662a3d1299accbf995f1ad7020fbaf66b",
+      "zip_entries": 560,
+      "artifact_id": 15343166512
+    },
+    {
+      "file": "03_Final_Models_CODE_ONLY.zip",
+      "bytes": 716109,
+      "sha256": "ecf10940d86f96673a78818d25f8117e0df6c3a52e443a36674df7b2a1b531ff",
+      "zip_entries": 207,
+      "artifact_id": 15343146519
+    },
+    {
+      "file": "04_Report_Materials.zip",
+      "bytes": 91458418,
+      "sha256": "29642288468948b6f8bf786afae7f5bf775949bc46528259198303c93f534d83",
+      "zip_entries": 4219,
+      "artifact_id": 15342847387
+    },
+    {
+      "file": "05_Experiment_Archive.zip",
+      "bytes": 199326942,
+      "sha256": "4eb7ecdd340f34d4c3c9ea5026a65711269b31d459f157420bba799c774fd980",
+      "zip_entries": 5020,
+      "artifact_id": 15343401028
+    }
+  ],
+  "team_dataset": {
+    "filename": "01_Datasets_TEAM_ONLY.zip",
+    "bytes": 59867754,
+    "sha256": "a236dc3a63d119991ef3e5a3a4f83845a8e8c519216a96c6ffd4247714ec9b0d",
+    "zip_entries": 28
+  },
+  "team_model_package": {
+    "filename": "03_Final_Models_TEAM_ONLY.zip",
+    "bytes": 456070820,
+    "sha256": "758b6229a6b09b60418e7be6c4c2a1bf5d946e9d979edce7c744913a75be2c92",
+    "zip_entries": 210,
+    "delivery": "six verified binary parts; reconstruct with provided manifest and join_model_parts.py"
+  },
+  "unavailable": [
+    "438 raw evaluation dataset: prior Project raw access denied",
+    "professor test not supplied",
+    "final team report and presentation not yet finalized",
+    "eight original full refits not rerun",
+    "historical notebook full execution not audited",
+    "historical individual prediction/result archive not retrievable outside already committed files"
+  ]
+}
