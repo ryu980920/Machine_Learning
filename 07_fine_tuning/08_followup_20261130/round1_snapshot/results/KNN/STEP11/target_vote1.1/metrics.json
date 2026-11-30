@@ -1,0 +1,52 @@
+{
+  "family": "KNN",
+  "step": "STEP11",
+  "condition": "target_vote1.1",
+  "scope": "NEW_STRATIFIED_PILOT_8528_BASE",
+  "seed": 42,
+  "threads": 2,
+  "dev_n": 1280,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false,
+  "correct": 1139,
+  "accuracy": 0.88984375,
+  "macro_precision": 0.8976001689251566,
+  "macro_recall": 0.88984375,
+  "macro_f1": 0.8904347296506561,
+  "class_correct": {
+    "0": 75,
+    "1": 76,
+    "2": 78,
+    "3": 70,
+    "4": 71,
+    "5": 68,
+    "6": 70,
+    "7": 71,
+    "8": 70,
+    "9": 77,
+    "A": 76,
+    "B": 57,
+    "C": 63,
+    "D": 65,
+    "E": 74,
+    "F": 78
+  },
+  "target_correct": 185,
+  "corrected": 4,
+  "regressed": 4,
+  "protected_pass": true,
+  "target_pass": true,
+  "development_gate": false,
+  "training_rows": 8528,
+  "params": {
+    "target_classes": [
+      "B",
+      "C",
+      "D",
+      "5"
+    ],
+    "factor": 1.1
+  },
+  "official_status": "pilot only"
+}

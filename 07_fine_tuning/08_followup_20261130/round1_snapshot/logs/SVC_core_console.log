@@ -1,0 +1,1 @@
+{"utc": "2026-11-30T00:18:42Z", "family": "SVC", "mode": "core", "step": "RUN", "condition": "environment", "status": "START", "python": "3.13.5", "sklearn": "1.8.0", "affinity": [2, 3], "seed": 42, "threads": 2, "official_flag": false}

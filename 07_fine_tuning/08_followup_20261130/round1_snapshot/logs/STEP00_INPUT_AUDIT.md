@@ -1,0 +1,11 @@
+# EXP-FT2-COMMON-000 — 원본 확보 및 실행 준비
+- 2026-11-30 KST. GitHub main head 0ee7a9b8c2e51bb08cf4474e78f55532eadc9e83 (조회 시점).
+- Library title search 미검색 → ZIP 목록에서 평가 kit 및 기존 followup 로그 복구. 컨테이너 직접 GitHub raw 접근 DNS 실패. GitHub Actions artifact 도구로 학습 원본 및 모델 ZIP 복구 성공.
+- Private evaluation kit SHA256 `eb6a4c8135a2a4e23f090a4e4a8ab138104d07895ce3776233e6f6d8a6741db5`; 내부 NPZ `73de49ac0a0e05eba5099a0a8c31b332ac8abec3fd7eebbc69eb875210770f31` manifest 일치. X (1280,28,28) uint8 0~255, 클래스 16×80, collector 4×320, finite 확인.
+- Development sources (run 45775698001 artifact 15095279779) SHA256 `b65e63786a7e6a86dadb6e25509cc03a231cdcf57ee1e26d8d27c2221bd0d69f` 일치. official_train 76800/official_val 19200/handmade_train 2560. 원본 audit의 exact matches=0은 이전 기록이며 신규 overlap 검사는 별도.
+- KNN model artifact 15097432745 ZIP SHA256 `6ac32dbb3b8a310c59efc6d6a69d5f1ff4ab877f3519b36c40dd033fbc7f99cd`, member SHA256 `ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9` 선정 기록 일치.
+- SVC 11/26 baseline artifact 15097273430 ZIP SHA256 `8ab3b57260e40882a9b18a7b808abd05a7c2c4a8afcf84fb15e8286a77d705bf` 일치. C2_G2 11/28 승인 바이너리 자체는 미확보. 동일 C=2/gamma 2×scale/weights 1 학습으로 복구 시도, hash 및 dev 재현 별도 기록.
+- 평가 환경: numpy 2.3.5/scipy 1.17.0/sklearn 1.8.0/skimage 0.26.0/joblib 1.5.3; CPU quota 4 cores, 4 GiB cgroup memory. Seed42 threads2. 서로 다른 CPU affinity로 동시 실행, 타이밍은 공유 자원 부하 영향 때문에 정식 채택 지표 아님.
+- 최초 KNN batch 1280 추론 1182/1280 재현. 16장 batch1 screen 약 206.41ms (warmup 미제외), 정식 1280×5가 아님.
+- SVC 최초 full feature 준비 동시 실행 중 OOM kill (cgroup memory.events oom_kill=1); 원본 데이터 조건 유지, 독립 per-image feature 계산을 2048 단위로 분할 후 재시도.
+- 비공개 NPZ/모델/prediction 원본은 공개 GitHub에 올리지 않음. Original Test, 교수님 Test 접근 및 사용 없음.

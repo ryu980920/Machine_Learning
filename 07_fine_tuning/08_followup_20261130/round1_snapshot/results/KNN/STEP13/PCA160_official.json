@@ -1,0 +1,15 @@
+{
+  "condition": "PCA160_official",
+  "correct": 18864,
+  "n": 19200,
+  "accuracy": 0.9825,
+  "macro_precision": 0.9825000362380756,
+  "macro_recall": 0.9824424007067833,
+  "macro_f1": 0.982426653980558,
+  "official_gate": true,
+  "delta_vs_historical_baseline": 8,
+  "batched_predict_s": 19.536241652000058,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false
+}

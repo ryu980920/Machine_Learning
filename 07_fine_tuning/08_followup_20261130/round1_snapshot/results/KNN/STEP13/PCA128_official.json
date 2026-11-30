@@ -1,0 +1,15 @@
+{
+  "condition": "PCA128_official",
+  "correct": 18856,
+  "n": 19200,
+  "accuracy": 0.9820833333333333,
+  "macro_precision": 0.9820549126830684,
+  "macro_recall": 0.9820051269428429,
+  "macro_f1": 0.981993142560047,
+  "official_gate": true,
+  "delta_vs_historical_baseline": 0,
+  "batched_predict_s": 17.301427291000095,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false
+}
