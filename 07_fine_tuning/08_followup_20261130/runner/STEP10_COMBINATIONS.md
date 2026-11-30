@@ -1,0 +1,2 @@
+# Step10 combinations
+Round3 full-development and official gates passed for C2G2_SW1.5 (1214,19002), C2G2_TW2 (1210,19003; previous Round2), C2G2_SW1.5_TW2 (1212,19004) and geometry_weight0.05 (1213,19020). Fixed three additional combinations: geometry .05 with SW1.5, TW2, and both. Same seed and source; no private validation data on runner; checkpoint saved before private evaluation; no adoption.

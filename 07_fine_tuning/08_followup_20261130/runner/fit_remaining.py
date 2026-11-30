@@ -10,6 +10,7 @@ from threadpoolctl import threadpool_limits
 sys.path.insert(0,str(Path(__file__).resolve().parents[3]/'06_final_validation/scripts'))
 import long_fit as f
 CASES={'C2G2_SW1.5':('STEP09',1.5,1.,None,False),'C2G2_SW1.5_TW2':('STEP09',1.5,2.,None,False),'geometry_weight0.05':('STEP06',1.,1.,.05,False),'targeted_aspect_100_per_class':('STEP04',1.,1.,None,True)}
+CASES.update({'geometry005_SW15':('STEP10',1.5,1.,.05,False),'geometry005_TW2':('STEP10',1.,2.,.05,False),'geometry005_SW15_TW2':('STEP10',1.5,2.,.05,False)})
 def geometry_raw(raw):
  c,_=f.deskew(f.BatchedCoM().transform(np.asarray(raw,dtype=np.float32).reshape(-1,784)))
  z=[]
