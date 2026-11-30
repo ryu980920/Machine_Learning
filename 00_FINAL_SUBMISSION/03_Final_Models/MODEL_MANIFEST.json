@@ -91,26 +91,29 @@
     },
     "SVC_Combined": {
       "checkpoint": "models/SVC_Combined.joblib",
-      "sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
-      "source": "2026-11-30 approved replacement",
+      "sha256": "801e0b242fdd2ae3fd6a3e22e8816fd0f138b61be310513fca7a241a9ed48311",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15097273430,
+      "source_archive_sha256": "8ab3b57260e40882a9b18a7b808abd05a7c2c4a8afcf84fb15e8286a77d705bf",
       "training_rows": 82080,
-      "official_dev_correct": 19018,
-      "source_run_id": 46333466076,
-      "source_artifact_id": 15339815595,
-      "source_artifact_note": "exact selected checkpoint"
+      "source": "2026-11-26 original frozen team model, not Fine Tuning",
+      "official_dev_correct": 18967,
+      "training_time_s": 178.5460216140001
     },
     "KNN_Combined": {
       "checkpoint": "models/KNN_Combined.joblib",
-      "sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
-      "source": "2026-11-30 approved replacement",
-      "training_rows": 113920,
-      "official_dev_correct": 18866,
+      "sha256": "ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9",
       "source_run_id": 45777648203,
       "source_artifact_id": 15097432745,
-      "source_artifact_note": "frozen source checkpoint used for PCA/adaptive packaging"
+      "source_archive_sha256": "6ac32dbb3b8a310c59efc6d6a69d5f1ff4ab877f3519b36c40dd033fbc7f99cd",
+      "training_rows": 113920,
+      "source": "2026-11-26 original frozen team model, not Fine Tuning",
+      "official_dev_correct": 18856,
+      "training_time_s": 31.555983235999975
     }
   },
   "original_test_used": false,
   "professor_test_used": false,
-  "public_binary_deployment": false
+  "public_binary_deployment": false,
+  "scope": "Original 10 team models, frozen 2026-11-26. Fine Tuning final pair is separate."
 }

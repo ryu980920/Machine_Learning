@@ -1,3 +1,3 @@
-# 팀 내부 가중치 위치
+# 원본 10개 모델 전용 비공개 가중치
 
-여기에는 공개 가중치를 추가하지 않는다. 별도 전달된 팀 내부 모델 ZIP에서 10개 joblib을 확보. SHA-256은 ../MODEL_MANIFEST.json.
+11/26 frozen 10개 joblib만 배치한다. SHA: ../MODEL_MANIFEST.json. FT 모델은 ../Fine_Tuning_Final/models/에 배치한다. 과거 8+2 ZIP의 Combined 두 파일은 원본과 SHA가 다르다. 원본 두 파일은 Manifest의 Actions artifact 또는 기존 팀 내부 원본 ZIP에서 확보한다. 공개 업로드 금지.

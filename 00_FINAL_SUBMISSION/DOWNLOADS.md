@@ -1,3 +1,5 @@
+> **범위 정정:** 아래 ZIP 및 해시는 과거 8+2 구성이다. 새 10+2 ZIP은 아직 생성하지 않았다. [원본 Manifest](03_Final_Models/MODEL_MANIFEST.json) · [FT 별도 경로](03_Final_Models/Fine_Tuning_Final/README.md).
+
 # 최종 제출 ZIP 및 검증 결과
 
 [패키징 Actions 실행 #46343247597 — 성공](https://github.com/ryu980920/Machine_Learning/actions/runs/46343247597) · [검증 JSON](PACKAGING_VERIFICATION.json)

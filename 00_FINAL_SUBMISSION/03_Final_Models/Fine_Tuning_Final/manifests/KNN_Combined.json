@@ -1,0 +1,12 @@
+{
+  "checkpoint_sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
+  "development_n": 1280,
+  "correct": 1185,
+  "accuracy": 0.92578125,
+  "macro_precision": 0.928710187921084,
+  "macro_recall": 0.92578125,
+  "macro_f1": 0.9257098132035294,
+  "confusion_matrix_exact_match": true,
+  "runtime_s_including_model_load": 9.095520107000084,
+  "scope": "new serialized package inference; prior development set, not independent test"
+}

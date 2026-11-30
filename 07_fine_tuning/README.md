@@ -1,3 +1,5 @@
+> **현재 범위 정정:** 원본 10개 팀 모델은 유지한다. 이 연구의 최종 FT 두 모델만 별도로 선정한다. [현재 FT 선정](../00_FINAL_SUBMISSION/03_Final_Models/Fine_Tuning_Final/CURRENT_FINAL_MODEL_SELECTION.json) · [정정 로그](../00_FINAL_SUBMISSION/03_Final_Models/EXP-MODEL-SCOPE-CORRECTION-20261130.md). 아래 기존 내용은 당시 연구 이력이다.
+
 > **2026-11-30 최종 모델 교체 승인:** SVC Combined = Geometry 5% + SW1.5 (94.921875%, 1215/1280); KNN Combined = PCA160 + selective Adaptive KNN K7 (92.578125%, 1185/1280). 나머지 8개 유지. [현재 선정 Manifest](https://github.com/ryu980920/Machine_Learning/blob/main/07_fine_tuning/05_final_models/CURRENT_FINAL_MODEL_SELECTION.json) · [교체 근거 및 실측 로그](https://github.com/ryu980920/Machine_Learning/tree/main/07_fine_tuning/05_final_models/approved_20261130/EXP-FT-FINAL-APPROVAL-20261130.md) · [신규 추론 코드/Notebook](https://github.com/ryu980920/Machine_Learning/tree/main/07_fine_tuning/05_final_models/approved_20261130). 기존 아래 내용과 수치는 1차/11월 26일의 역사적 자료이며 현재 선정이 아니다.
 
 # SVC · KNN Fine-Tuning — 팀원 인수인계

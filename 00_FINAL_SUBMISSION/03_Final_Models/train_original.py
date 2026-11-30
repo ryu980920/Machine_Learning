@@ -6,7 +6,7 @@ import argparse,sys,shutil,tempfile,json
 from pathlib import Path
 from threadpoolctl import threadpool_limits
 ROOT=Path(__file__).resolve().parent
-NAMES=['MLP_Normal','MLP_Combined','SVC_Normal','KNN_Normal','HGB_Normal','HGB_Combined','ExtraTrees_Normal','ExtraTrees_Combined']
+NAMES=['MLP_Normal','MLP_Combined','SVC_Normal','SVC_Combined','KNN_Normal','KNN_Combined','HGB_Normal','HGB_Combined','ExtraTrees_Normal','ExtraTrees_Combined']
 p=argparse.ArgumentParser();p.add_argument('--family',choices=NAMES,required=True);p.add_argument('--development',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
 out=a.out.resolve();out.mkdir(parents=True,exist_ok=False)
 with tempfile.TemporaryDirectory() as d:

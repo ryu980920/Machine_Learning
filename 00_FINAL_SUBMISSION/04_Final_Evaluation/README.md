@@ -1,16 +1,25 @@
-# 현재 10개 모델 비교 (개발 정확도, 독립 Test 아님)
+# 원본 10개 팀 모델 평가 (11/26 동결)
 
-| 모델 | 버전 | Accuracy | 정답/1280 | Macro F1 |
-|---|---|---:|---:|---:|
-| SVC_Combined | geometry005_SW15 | 94.9219% | 1215 | 94.9010% |
-| KNN_Combined | FT3-KNN-ADAPT-0.65-K7 | 92.5781% | 1185 | 92.5710% |
-| KNN_Normal | 2026-11-26 frozen | 90.7031% | 1161 | 90.6898% |
-| HGB_Combined | 2026-11-26 frozen | 90.3125% | 1156 | 90.3257% |
-| SVC_Normal | 2026-11-26 frozen | 89.2188% | 1142 | 89.1275% |
-| HGB_Normal | 2026-11-26 frozen | 88.1250% | 1128 | 88.1360% |
-| MLP_Combined | 2026-11-26 frozen | 87.5000% | 1120 | 87.4422% |
-| MLP_Normal | 2026-11-26 frozen | 87.4219% | 1119 | 87.5332% |
-| ExtraTrees_Combined | 2026-11-26 frozen | 87.0313% | 1114 | 87.0775% |
-| ExtraTrees_Normal | 2026-11-26 frozen | 85.1563% | 1090 | 85.2328% |
+| 모델 | Accuracy | 정답/1280 | Macro F1 |
+|---|---:|---:|---:|
+| SVC_Combined | 93.6719% | 1199 | 93.6454% |
+| KNN_Combined | 92.3438% | 1182 | 92.3269% |
+| KNN_Normal | 90.7031% | 1161 | 90.6898% |
+| HGB_Combined | 90.3125% | 1156 | 90.3257% |
+| SVC_Normal | 89.2188% | 1142 | 89.1275% |
+| HGB_Normal | 88.1250% | 1128 | 88.1360% |
+| MLP_Combined | 87.5000% | 1120 | 87.4422% |
+| MLP_Normal | 87.4219% | 1119 | 87.5332% |
+| ExtraTrees_Combined | 87.0313% | 1114 | 87.0775% |
+| ExtraTrees_Normal | 85.1563% | 1090 | 85.2328% |
 
-[현재 비교 CSV](CURRENT_10_MODEL_COMPARISON.csv) · [교체 근거](MODEL_SELECTION_APPROVAL.md) · [11/26 역사적 10모델 원본](historical_20261126/). 8개 모델은 11/26 실측값; SVC/KNN Combined는 11/30 승인 결과로 교체. 정확도는 동일 1280장 기준이나 추론 시간 환경/백엔드가 달라 최신 10개 모델의 단일 환경 속도 순위는 작성하지 않는다. 신규 KNN 전체 재학습 시간/신규 SVC total training time의 미확인 값은 비워 둔다. Original Test 및 교수님 Test 미사용.
+[10개 비교 CSV](CURRENT_10_MODEL_COMPARISON.csv) · [원본 실측](historical_20261126/results/summary.csv)
+
+## 별도 Fine Tuning 최종 모델 2개
+
+| 모델 | 원본 Accuracy | FT Accuracy | 개선 |
+|---|---:|---:|---:|
+| SVC Combined | 93.671875% | 94.921875% | +1.25%p |
+| KNN Combined | 92.34375% | 92.578125% | +0.234375%p |
+
+[FT 전용 모델](../03_Final_Models/Fine_Tuning_Final/README.md) · [기존 FT 비교](LATEST_TWO_MODEL_COMPARISON.csv) · [정정 기록](../03_Final_Models/EXP-MODEL-SCOPE-CORRECTION-20261130.md). 1,280장은 개발 평가, 독립 Test 아님. 서로 다른 환경/백엔드의 추론 시간은 혼합해 순위를 산정하지 않는다.

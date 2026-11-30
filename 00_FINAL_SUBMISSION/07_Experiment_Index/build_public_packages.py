@@ -20,10 +20,15 @@ def open_zip(n):return zipfile.ZipFile(OUT/n,'w',zipfile.ZIP_DEFLATED,compressle
 # Verify the original 4,849 entries still exist byte-identical except intentionally updated root README.
 orig=list(csv.DictReader((HUB/'MASTER_MANIFEST.csv').open()))
 assert len(orig)==4849
+# Scope correction changes active pointers/notebooks only. Preserve pinned bytes in historical archive.
+corrected_paths = ["README.md","07_fine_tuning/05_final_models/CURRENT_FINAL_MODEL_SELECTION.json","07_fine_tuning/01_SVC/07_Final_Model/CURRENT_FINAL_MODEL_SELECTION.json","07_fine_tuning/02_KNN/08_Final_Model/CURRENT_FINAL_MODEL_SELECTION.json","07_fine_tuning/README.md","07_fine_tuning/05_final_models/approved_20261130/README.md","08_consolidated_notebooks/06_Final_Models/Individual/SVC_Combined.ipynb","08_consolidated_notebooks/06_Final_Models/Individual/KNN_Combined.ipynb","08_consolidated_notebooks/06_Final_Models/02_Final_Inference.ipynb"]
 for r in orig:
-    if r['source_path']=='README.md':continue
+    if r['source_path'] in corrected_paths:
+        assert (ROOT/r['source_path']).is_file() and blob(original_blob(ORIGINAL,r['source_path']))==r['git_blob_sha1'],r['source_path'];continue
     p=ROOT/r['source_path'];assert p.is_file() and blob(p.read_bytes())==r['git_blob_sha1'],r['source_path']
 for r in csv.DictReader((HUB/'07_Experiment_Index/COPY_PROVENANCE.csv').open()):
+    if r['hub_path']=='00_FINAL_SUBMISSION/03_Final_Models/CURRENT_FINAL_MODEL_SELECTION.json':
+        assert blob(original_blob(r['source_commit'],r['source_path']))==r['git_blob_sha1'];continue
     assert blob((ROOT/r['hub_path']).read_bytes())==r['git_blob_sha1'],r['hub_path']
 for r in csv.DictReader((HUB/'07_Experiment_Index/FEATURE_KIT_INDEX.csv').open()):
     assert blob((HUB/'03_Final_Models/feature_kit'/r['relative_path']).read_bytes())==r['git_blob_sha1'],r['relative_path']
@@ -62,7 +67,7 @@ with open_zip('05_Experiment_Archive.zip') as z:
     for r in csv.DictReader((HUB/'07_Experiment_Index/HISTORICAL_EXTRA_TREES.csv').open()):
         data=original_blob(EXTRA,r['source_path']);assert blob(data)==r['git_blob_sha1'];z.writestr('extra_trees_pinned/'+r['source_path'],data)
     z.write(HUB/'MASTER_MANIFEST.csv','MASTER_MANIFEST.csv')
-result={'source_commit':ORIGINAL,'original_files':len(orig),'original_paths_preserved_except_root_readme_intentional_update':True,'historical_extra_trees_files':170,'dataset_sha256_verified':verified,'private_data_added':False,'archives':[]}
+result={'source_commit':ORIGINAL,'original_files':len(orig),'original_paths_preserved_except_documented_scope_correction':True,'scope_corrected_paths':corrected_paths,'historical_extra_trees_files':170,'dataset_sha256_verified':verified,'private_data_added':False,'archives':[]}
 for p in sorted(OUT.glob('*.zip')):
     result['archives'].append({'file':p.name,'bytes':p.stat().st_size,'sha256':sha(p),'zip_entries':verify_zip(p)})
 (OUT/'PACKAGING_VERIFICATION.json').write_text(json.dumps(result,indent=2)+'\n')

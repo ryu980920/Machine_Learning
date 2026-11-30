@@ -1,3 +1,5 @@
+> **범위 정정:** 이 릴리스는 별도 최종 Fine Tuning 2개 전용이며 원본 10개 팀 모델을 교체하지 않는다. [정정 기록](../../../00_FINAL_SUBMISSION/03_Final_Models/EXP-MODEL-SCOPE-CORRECTION-20261130.md).
+
 # Approved SVC / KNN Combined — 2026-11-30
 
 사용자 승인에 따른 최종 모델 교체용 로컬 패키지. `models/`의 두 joblib과 SHA-256 검증형 `approved_inference.py`, 동결 전처리 코드 `feature_kit/`, 의존성, 재현 코드와 검증 로그 포함. 1,280장 비공개 평가 이미지, 개별 예측 및 원본/교수님 Test 데이터 미포함. 모델 바이너리는 공개 저장소에 커밋하지 않는다. 훈련된 KNN 특징 및 SVC support vectors가 포함되므로 팀 내부의 신뢰된 파일로 취급한다.

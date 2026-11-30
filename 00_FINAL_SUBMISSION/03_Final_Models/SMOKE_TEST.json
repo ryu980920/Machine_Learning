@@ -1,5 +1,5 @@
 {
-  "scope": "3 synthetic nonempty images per model; packaging smoke, not performance evaluation",
+  "scope": "Historical smoke for eight unchanged checkpoints only; restored original SVC/KNN Combined not newly smoke-tested.",
   "python": "3.13.5",
   "models": [
     {
@@ -81,28 +81,12 @@
       ],
       "labels_in_range": true,
       "seconds_including_load": 0.03485336700032349
-    },
-    {
-      "model": "SVC_Combined",
-      "status": "PASS",
-      "n": 3,
-      "shape": [
-        3
-      ],
-      "labels_in_range": true,
-      "seconds_including_load": 0.6703780650004774
-    },
-    {
-      "model": "KNN_Combined",
-      "status": "PASS",
-      "n": 3,
-      "shape": [
-        3
-      ],
-      "labels_in_range": true,
-      "seconds_including_load": 0.8982830949989875
     }
   ],
   "original_test_used": false,
-  "professor_test_used": false
+  "professor_test_used": false,
+  "restored_original_models_not_retested": [
+    "KNN_Combined",
+    "SVC_Combined"
+  ]
 }

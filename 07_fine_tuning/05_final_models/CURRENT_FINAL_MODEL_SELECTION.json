@@ -1,12 +1,13 @@
 {
   "decision_date": "2026-11-30",
-  "status": "final_model_selection_approved_and_inference_code_replaced_private_checkpoints",
+  "status": "approved_final_fine_tuning_pair_separate",
   "supersedes": "CURRENT_FINAL_MODEL_SELECTION_20261128.json (historical approved selection)",
-  "scope": "Replace SVC Combined and KNN Combined only in ten-model lineup. Other eight selections unchanged. Public repository publishes code/aggregate evidence; private model bundle delivered separately. Not independent test.",
+  "scope": "Original 10 frozen team-model lineup remains unchanged. Final Fine Tuning pair separately approved.",
   "approval": {
     "source": "user explicit approval in conversation 2026-11-30",
     "KNN_optimized_backend": true,
-    "automatic_adoption": false
+    "automatic_adoption": false,
+    "scope_clarification": "2026-11-30: original 10 team models preserved; separate FT pair."
   },
   "seed": 42,
   "threads": 2,
@@ -39,7 +40,7 @@
     "selected_matched_ms": 24.081273486875,
     "timing_baseline": "retrained C2_G2; not identical SHA to previous approval",
     "fit_s": 390.192906241,
-    "existing_model_replacement_approved": true,
+    "existing_model_replacement_approved": false,
     "public_checkpoint_available": false,
     "artifact_retention_finite": true,
     "package_verification": {
@@ -55,10 +56,12 @@
       "single_raw_smoke_n": 16,
       "single_raw_smoke_mismatches": 0,
       "scope": "new serialized package batch replay with verified cached features; 16 raw single-image smoke; initial full raw single-image replay exceeded execution limit; prior Round4 full matched timing remains evidence"
-    }
+    },
+    "fine_tuning_final_selected": true,
+    "original_team_checkpoint_sha256": "801e0b242fdd2ae3fd6a3e22e8816fd0f138b61be310513fca7a241a9ed48311"
   },
   "KNN_Combined": {
-    "decision": "replace_original",
+    "decision": "select_separate_fine_tuning_final",
     "previous": "frozen_20261126",
     "selected": "FT3-KNN-ADAPT-0.65-K7",
     "checkpoint": "models/KNN_Combined.joblib (private release bundle)",
@@ -112,7 +115,7 @@
     },
     "native_timing_completed_per_model": 96,
     "native_timing_required_per_model": 6400,
-    "existing_model_replacement_approved": true,
+    "existing_model_replacement_approved": false,
     "public_checkpoint_available": false,
     "package_verification": {
       "checkpoint_sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
@@ -125,7 +128,9 @@
       "confusion_matrix_exact_match": true,
       "runtime_s_including_model_load": 9.095520107000084,
       "scope": "new serialized package inference; prior development set, not independent test"
-    }
+    },
+    "fine_tuning_final_selected": true,
+    "original_team_checkpoint_sha256": "ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9"
   },
   "release": {
     "directory": "07_fine_tuning/05_final_models/approved_20261130",

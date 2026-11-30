@@ -20,12 +20,8 @@ def predict(family, raw, root=ROOT):
     raw=raw.reshape(-1,784)
     sys.path.insert(0,str(root/'feature_kit')); import final_benchmark as fb
     with threadpool_limits(2):
-        if family in ('KNN_Combined','SVC_Combined'):
-            from approved_inference import ApprovedPredictor
-            p=ApprovedPredictor(family,path,fb).predict(raw)
-        else:
-            m=joblib.load(path); assert np.array_equal(m.classes_,np.arange(16))
-            p=np.asarray([int(m.predict(fb.feature(family,img.reshape(1,784)))[0]) for img in raw],dtype=int)
+        m=joblib.load(path); assert np.array_equal(m.classes_,np.arange(16))
+        p=np.asarray([int(m.predict(fb.feature(family,img.reshape(1,784)))[0]) for img in raw],dtype=int)
     assert p.shape==(len(raw),) and np.isin(p,np.arange(16)).all()
     return p
 

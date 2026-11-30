@@ -1,10 +1,11 @@
-# 최종 모델 10개: 학습/추론
+# 원본 10개 팀 모델 + 별도 최종 Fine Tuning 2개
 
-실제 팀 내부 가중치 10개 확보 및 SHA-256 확인, 새 공통 예측 코드에서 합성 이미지 3장씩 smoke 10/10 PASS. 공개 저장소에는 가중치 없음. 팀 내부 분할 ZIP과 [MODEL_MANIFEST.json](MODEL_MANIFEST.json)으로 복원. [최종 모델별 Notebook](notebooks/) · [학습 재현 가이드](TRAINING_GUIDE.md) · [실행 검증](SMOKE_TEST.json). 기존 8개 동결 모델 유지, SVC/KNN Combined만 승인 교체. 기존 1280장은 개발 평가. 새 전체 학습/독립 평가를 수행한 것은 아님.
+- **원본 10개:** 2026-11-26 동결 모델 그대로. SVC Combined C=1/gamma=scale, KNN Combined K=3, 두 모델 모두 CoM→Deskew→Pixel/HOG 20:80 (1108 features). [Manifest](MODEL_MANIFEST.json) · [추론 Notebook](notebooks/) · [학습 가이드](TRAINING_GUIDE.md).
+- **최종 FT 2개:** [Fine_Tuning_Final](Fine_Tuning_Final/README.md). SVC Geometry 5%+SW1.5, KNN PCA160+Adaptive K7. 원본 10개에 덮어쓰지 않는다.
 
 ```bash
 python -m pip install -r requirements.txt
-python predict.py --family SVC_Combined --input your_input.npz --out predictions.csv
+python predict.py --family SVC_Combined --input your_input.npz --out original_predictions.csv
 ```
 
-팀 내부 모델을 `models/<family>.joblib`에 두면 SHA 검증 후 실행한다. `feature_kit/`에 고정 원본 전처리 코드를 포함한다. 가중치 공개 업로드 금지.
+원본 가중치는 `models/<family>.joblib`, FT 가중치는 `Fine_Tuning_Final/models/`에 별도로 배치한다. SHA 검증 필수. 상위 폴더의 기존 approved_inference.py 등 FT 관련 파일은 과거 패키지 호환용이며 원본 10개 추론에는 사용하지 않는다. [정정 로그](EXP-MODEL-SCOPE-CORRECTION-20261130.md). 이번 정정은 신규 모델 실행/재학습/독립 Test를 포함하지 않는다.
