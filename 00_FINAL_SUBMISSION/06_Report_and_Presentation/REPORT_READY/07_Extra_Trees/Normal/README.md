@@ -1,6 +1,6 @@
 # Extra_Trees/Normal — 보고서용 원본 근거
 
-[연구 흐름 및 전체 색인](../../../05_Report_Materials/Extra_Trees/Normal/01_Research_Flow.md) · [전체 실험 원본](https://github.com/ryu980920/Machine_Learning/tree/ec30f7fd4a97de9f8336df2eef6a52b394c810c0/05_model_optimize/Extra_Trees/Normal/)
+[연구 흐름 및 전체 색인](../../../../05_Report_Materials/Extra_Trees/Normal/01_Research_Flow.md) · [전체 실험 원본](https://github.com/ryu980920/Machine_Learning/tree/ec30f7fd4a97de9f8336df2eef6a52b394c810c0/05_model_optimize/Extra_Trees/Normal/)
 
 | 실험 단계 | 실제 복사 파일 | 출처 |
 |---|---|---|
