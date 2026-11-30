@@ -1,0 +1,23 @@
+{
+  "condition": "aspect_TW2",
+  "step": "STEP10",
+  "C": 2.0,
+  "gamma_multiplier": 2.0,
+  "handmade_weight": 1.0,
+  "target_weight": 2.0,
+  "geometry_weight": null,
+  "aspect_augmentation": true,
+  "seed": 42,
+  "threads": 2,
+  "private_development_used": false,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false,
+  "geometry_feature_indices": null,
+  "pca_dims": null,
+  "gamma": 2.565814733505249,
+  "training_rows": 82380,
+  "dims": 1108,
+  "dtype": "float32",
+  "training_prepare_s": 12.683764195999998
+}

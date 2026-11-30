@@ -1,0 +1,11 @@
+{
+  "condition": "FT4-KNN-HOG-SUPP-0.05",
+  "supplement_weight": 0.05,
+  "local_hog_cell": 4,
+  "training_rows": 113920,
+  "dims": 2404,
+  "seed": 42,
+  "threads": 2,
+  "original_test_used": false,
+  "professor_test_used": false
+}

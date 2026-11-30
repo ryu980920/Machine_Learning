@@ -1,0 +1,27 @@
+{
+  "condition": "geometry_shape005",
+  "step": "STEP06",
+  "C": 2.0,
+  "gamma_multiplier": 2.0,
+  "handmade_weight": 1.0,
+  "target_weight": 1.0,
+  "geometry_weight": 0.05,
+  "aspect_augmentation": false,
+  "seed": 42,
+  "threads": 2,
+  "private_development_used": false,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false,
+  "geometry_feature_indices": [
+    0,
+    1,
+    2
+  ],
+  "pca_dims": null,
+  "gamma": 2.558220059458835,
+  "training_rows": 82080,
+  "dims": 1111,
+  "dtype": "float64",
+  "training_prepare_s": 38.68020615500001
+}
