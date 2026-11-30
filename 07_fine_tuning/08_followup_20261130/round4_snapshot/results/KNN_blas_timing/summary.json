@@ -1,0 +1,23 @@
+{
+  "n_measured_per_model": 6400,
+  "required_per_model": 6400,
+  "completed_blocks": 200,
+  "mean_ms": {
+    "baseline": 41.44948704671875,
+    "PCA128": 8.770502724375,
+    "PCA160": 9.61838530234375,
+    "PCA160_adaptive_0.65_K7": 9.282219541875001
+  },
+  "mismatches": {
+    "baseline": 0,
+    "PCA128": 0,
+    "PCA160": 0,
+    "PCA160_adaptive_0.65_K7": 0
+  },
+  "formal_count_complete": true,
+  "native_timing": false,
+  "independent_of_local_svc_workload": "operator must ensure",
+  "sessions": [
+    "acbc2f46f24d4261bf10e0990baf8fc7"
+  ]
+}

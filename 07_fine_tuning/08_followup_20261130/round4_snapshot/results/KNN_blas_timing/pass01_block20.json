@@ -1,0 +1,24 @@
+{
+  "session": "acbc2f46f24d4261bf10e0990baf8fc7",
+  "repeat": 1,
+  "start": 608,
+  "n": 32,
+  "sum_ms": {
+    "baseline": 880.670493,
+    "PCA128": 233.660199,
+    "PCA160": 263.713299,
+    "PCA160_adaptive_0.65_K7": 274.120656
+  },
+  "mismatches": {
+    "baseline": 0,
+    "PCA128": 0,
+    "PCA160": 0,
+    "PCA160_adaptive_0.65_K7": 0
+  },
+  "end_to_end_batch1": true,
+  "native_cutoff_tie_fallback_total": {
+    "baseline": 31,
+    "PCA128": 35,
+    "PCA160": 59
+  }
+}

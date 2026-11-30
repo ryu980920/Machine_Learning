@@ -71,7 +71,34 @@
       "official_gate": true,
       "accuracy_guardrails_pass": true
     },
-    "timing_status": "pending final benchmark"
+    "timing_status": "complete optimized BLAS batch1; original native formal timing remains partial (96/6400)",
+    "timing_optimized": {
+      "n_measured_per_model": 6400,
+      "required_per_model": 6400,
+      "completed_blocks": 200,
+      "mean_ms": {
+        "baseline": 41.44948704671875,
+        "PCA128": 8.770502724375,
+        "PCA160": 9.61838530234375,
+        "PCA160_adaptive_0.65_K7": 9.282219541875001
+      },
+      "mismatches": {
+        "baseline": 0,
+        "PCA128": 0,
+        "PCA160": 0,
+        "PCA160_adaptive_0.65_K7": 0
+      },
+      "formal_count_complete": true,
+      "native_timing": false,
+      "independent_of_local_svc_workload": "operator must ensure",
+      "sessions": [
+        "acbc2f46f24d4261bf10e0990baf8fc7"
+      ],
+      "reduction_pct": 77.60594834041545
+    },
+    "native_timing_completed_per_model": 96,
+    "native_timing_required_per_model": 6400,
+    "optimized_inference_backend_approval_required": true
   },
   "SVC": {
     "baseline_condition": "C2_G2",
