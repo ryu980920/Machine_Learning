@@ -1,0 +1,63 @@
+name: Build final submission public packages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/final-submission-packages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch exact historical Extra Trees source
+        run: git fetch origin ec30f7fd4a97de9f8336df2eef6a52b394c810c0
+      - name: Verify and create public archives
+        env:
+          PACKAGE_OUT: ${{ runner.temp }}/submission_packages
+        run: python3 00_FINAL_SUBMISSION/07_Experiment_Index/build_public_packages.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 01_Datasets_PUBLIC
+          path: ${{ runner.temp }}/submission_packages/01_Datasets_PUBLIC.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 02_Research_Notebooks
+          path: ${{ runner.temp }}/submission_packages/02_Research_Notebooks.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 03_Final_Models_CODE_ONLY
+          path: ${{ runner.temp }}/submission_packages/03_Final_Models_CODE_ONLY.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 04_Report_Materials
+          path: ${{ runner.temp }}/submission_packages/04_Report_Materials.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 05_Experiment_Archive
+          path: ${{ runner.temp }}/submission_packages/05_Experiment_Archive.zip
+          compression-level: 0
+          retention-days: 30
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PACKAGING_VERIFICATION
+          path: ${{ runner.temp }}/submission_packages/PACKAGING_VERIFICATION.json
+          retention-days: 30
+          if-no-files-found: error

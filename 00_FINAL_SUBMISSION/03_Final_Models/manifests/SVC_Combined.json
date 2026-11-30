@@ -1,0 +1,14 @@
+{
+  "checkpoint_sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
+  "development_n": 1280,
+  "correct": 1215,
+  "accuracy": 0.94921875,
+  "macro_precision": 0.9503508245825103,
+  "macro_recall": 0.9492187500000001,
+  "macro_f1": 0.9490099593880545,
+  "confusion_matrix_exact_match": true,
+  "batch_cached_features": true,
+  "single_raw_smoke_n": 16,
+  "single_raw_smoke_mismatches": 0,
+  "scope": "new serialized package batch replay with verified cached features; 16 raw single-image smoke; initial full raw single-image replay exceeded execution limit; prior Round4 full matched timing remains evidence"
+}

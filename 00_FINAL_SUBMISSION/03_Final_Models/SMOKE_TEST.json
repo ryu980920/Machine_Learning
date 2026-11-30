@@ -1,0 +1,108 @@
+{
+  "scope": "3 synthetic nonempty images per model; packaging smoke, not performance evaluation",
+  "python": "3.13.5",
+  "models": [
+    {
+      "model": "ExtraTrees_Normal",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 3.275790040999709
+    },
+    {
+      "model": "ExtraTrees_Combined",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 1.8277641740005492
+    },
+    {
+      "model": "HGB_Combined",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.4627499260004697
+    },
+    {
+      "model": "HGB_Normal",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.6158531669989316
+    },
+    {
+      "model": "KNN_Normal",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 2.794028033000359
+    },
+    {
+      "model": "MLP_Normal",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.04408592899926589
+    },
+    {
+      "model": "SVC_Normal",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.44921027700002014
+    },
+    {
+      "model": "MLP_Combined",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.03485336700032349
+    },
+    {
+      "model": "SVC_Combined",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.6703780650004774
+    },
+    {
+      "model": "KNN_Combined",
+      "status": "PASS",
+      "n": 3,
+      "shape": [
+        3
+      ],
+      "labels_in_range": true,
+      "seconds_including_load": 0.8982830949989875
+    }
+  ],
+  "original_test_used": false,
+  "professor_test_used": false
+}

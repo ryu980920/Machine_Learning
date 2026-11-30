@@ -1,0 +1,24 @@
+# EXP-FT-FINAL-APPROVAL-20261130 — SVC · KNN Combined 최종 모델 교체 승인 및 배포
+
+## 1. 목적과 승인
+2026-11-30 팀 리더가 두 추천 후보 교체, 최적화 KNN 추론 적용 및 GitHub 배포를 명시적으로 승인. 10개 모델 중 SVC Combined와 KNN Combined만 교체. 나머지 8개 선정 및 11/26 실측 원본 CSV/그래프/Manifest는 유지한다. 이전 11/28 선정 Manifest는 보존. 원본/교수님 Test 미사용.
+
+## 2. 변경 전후 실측 성능 (1,280장 개발, 19,200장 공식)
+| 모델 | 기존 → 신규 정답 | Accuracy (%) | Macro Precision (%) | Macro F1 (%) | 공식 정답 | 동일 구현 시간(ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| KNN | 1182 → 1185 | 92.34375 → 92.578125 | 92.616882 → 92.871019 | 92.326894 → 92.570981 | 18856 → 18866 | 41.449487 → 9.282220 (optimized) |
+| SVC | 1209 → 1215 | 94.453125 → 94.921875 | 94.604998 → 95.035082 | 94.413667 → 94.900996 | 19003 → 19018 | 23.324126 → 24.081273 (native) |
+
+Macro Recall equals accuracy on the balanced 80-per-class development set. Accuracy improvements +0.234375pp and +0.46875pp respectively; SVC vs 11/26 first baseline 1199/1280 +1.25pp. Timing ratios from measured 6400 calls/model: KNN -77.605948%, SVC +3.246201%; not a cross-family or historical-run speed comparison.
+
+## 3. SVC 선정 근거
+C2_G2 → geometry005_SW15. C=2, gamma multiplier 2, absolute gamma 2.562485560459944, Geometry .05, handmade weight 1.5, target weight 1, 82,080 rows, 1114 features. Development +6 (9 corrected, 3 regressed), B/C/D 211→213, official +15, protected 0/8/6 and precision/F1 gates pass. Official minimum 18984. 95% requires 1216; short by 1. Among tested passing candidates highest development accuracy; geometry .075 had higher official score 19027 but only 1213 development correct. SW1.5 alone 1214/19002; triple geometry .05+SW1.5+TW2 1214/19017. Matched speed +3.246% within preferred +10%. No claim of independent significance or highest official score. Preserve actual artifact run 46333466076, artifact 15339815595, SHA c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727; no refit for release.
+
+## 4. KNN 선정 근거
+Frozen 1108-dim K3 → train-only PCA fit 512 and retain 160 dims, K3 distance vote, confidence <.65 with K3 or K7 winner in B/C/D permits K7 prediction. 113,920 original training rows. +3 correct, B/C/D 203→205, official +10; protected class, precision/F1 and official minimum 18837 pass. PCA160 alone 1183/18864; adaptive changes +2 correct vs PCA160 (3 corrected, 1 regressed; target count does not further improve vs PCA160). Original approved baseline gate is the selection criterion; stricter incremental PCA160 gate failed and is disclosed. PCA128 speed-only same accuracy and small precision decrease; local HOG .10 same 1185 but target gate failed; retain none of these as final. Optimized BLAS screening/exact refinement validated 6400 calls each for four models with zero mismatches; source native full timing only 96/6400. Approve optimized implementation explicitly; do not claim full native speedup. Source checkpoint hash ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9; packaged PCA+KNN hash bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f.
+
+## 5. 실제 교체 및 검증
+New private bundle contains two serialized joblib files, pinned dependencies, code-only feature kit and SHA-pinned inference script/Notebook. No evaluation NPZ, individual predictions or independent Test data. KNN built using original source checkpoint; replayed 1280 raw images through new optimized implementation and matched original CM exactly. SVC copied verified byte-identical artifact; raw 1280 single-call replay timed out, then cached-feature batch 1280 replay and 16 raw single-image smoke completed; CM exact match and 0 smoke mismatches. Earlier full raw timing results remain supporting evidence. Official 19200 scores are prior measured results, not newly re-run for packaging. Empty foreground image rejects as in original CoM; nonempty synthetic code-only kit smoke passed. See package_build.json, verification.json and previous Round4 timing blocks. Existing approved C2_G2 timing baseline was a reproduced checkpoint, not byte-identical to prior approved model. Timing records include operator-workload caveat.
+
+## 6. 배포 및 롤백
+Update current selection in three locations and current inference notebooks. Publish scripts and logs to main, keep original scripts / snapshots for historical reproduction. Binary bundle supplied privately; not committed to public repo because fitted features/support vectors and evaluation inputs have private handling requirements. Existing SVC Actions artifact available for finite retention; KNN new package can be rebuilt using source artifact and build_release.py. Use only trusted hash-pinned files. Roll back by restoring 11/28 selection from archive and its historical inference code pinned to commit ce15a3ee702ccefa774a054a74d836fbf49c74f8; do not overwrite prior evidence. Repeated development set was used in selection; independent test not claimed.

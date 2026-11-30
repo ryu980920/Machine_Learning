@@ -1,0 +1,10 @@
+path,images,role,availability,expected_sha256,notes
+"01_Official/MNIST_EMNIST_official_split_112000.npz","112000","76800 Train + 19200 development + 16000 independent Original Test","public existing","0e9570d0eb04c0c1da99d043b85bfdab7f3b639eebe4b10335b05b57ad671879","original split; independent Test not used"
+"02_Handmade_Training/ml26_41.npz","640","Handmade Combined training and earlier Group CV","public existing","0a829172a72787c770139c73de34cc8b751181829ff6fe08ec260247b9be5a2f","img,label,label_id"
+"02_Handmade_Training/ml26_42.npz","640","Handmade Combined training and earlier Group CV","public existing","f364fb453d05b4fe2a705c2b8a80683b404608c7c257d664e3ec7ac86932d4c5","img,label,label_id"
+"02_Handmade_Training/ml26_43.npz","640","Handmade Combined training and earlier Group CV","public existing","10db20997c727c1bc1f1299f8e89626fadd3ec9618468d6759c86b0d2ddc4a66","img,label,label_id"
+"02_Handmade_Training/ml26_44.npz","640","Handmade Combined training and earlier Group CV","public existing","0e266a36e7b29edfcca0514836b5c383d13939948b4e335d70f61bb40bdc084d","img,label,label_id"
+"04_Additional_Experimental/CMB010_7_8_9_B_480.npz","480","experimental training candidate not adopted","public existing","3d1686c67d7bb5c6193384eca1aa9218213c842252baa5b7e172698743b83fc7","X,images,y,labels"
+"03_Handmade_Validation/handmade_validation_1280.npz","1280","repeated-use development only","team-only separate package","73de49ac0a0e05eba5099a0a8c31b332ac8abec3fd7eebbc69eb875210770f31","not published"
+"04_Additional_Experimental/438_external","438","historical diagnosis/evaluation","raw original not accessible this session","","do not substitute 480"
+"05_Professor_Test","","independent test","not supplied / not used","","no fabricated file"

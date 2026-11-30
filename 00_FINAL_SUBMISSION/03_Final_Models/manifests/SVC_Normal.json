@@ -1,0 +1,95 @@
+{
+  "model": "SVC_Normal",
+  "training_rows": 76800,
+  "training_prepare_s": 12.09799356100001,
+  "fit_s": 141.65427789199998,
+  "training_time_s": 153.752271453,
+  "checkpoint_sha256": "ab1f45d537c2a79d85f7c619a90bf209a9954c2efbcca056398993f6b9c19021",
+  "checkpoint_bytes": 22679078,
+  "config": {
+    "C": 1.0,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": false,
+    "random_state": null,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "augmentation": {},
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "threads": 2,
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "scikit-image": "0.26.0",
+      "joblib": "1.5.3",
+      "opencv-python-headless": "4.13.0.92"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libopenblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/opencv_python_headless.libs/libopenblasp-r0-59ffcd50.3.15.so",
+        "version": "0.3.15",
+        "threading_layer": "pthreads",
+        "architecture": "Zen"
+      }
+    ]
+  },
+  "warnings": [],
+  "validation_loaded_during_fit": false,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "official_dev_accuracy": 0.9886979166666666,
+  "official_dev_correct": 18983,
+  "reference_correct": 18983,
+  "reference_match": true
+}

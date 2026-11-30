@@ -1,3 +1,11 @@
+# 최종 제출 자료 허브 — 2026-11-30
+
+[**00_FINAL_SUBMISSION — 데이터·코드·10개 모델·최종 평가·보고서 근거 한곳에서 확보**](00_FINAL_SUBMISSION/README.md)
+
+현재 승인: **SVC Combined 94.921875% / KNN Combined 92.578125%**, 기존 8개 모델 유지. [현재 최종 비교](00_FINAL_SUBMISSION/04_Final_Evaluation/README.md) · [교체 근거](00_FINAL_SUBMISSION/03_Final_Models/EXP-FT-FINAL-APPROVAL-20261130.md). 팀 내부 모델 바이너리와 비공개 1280장 원본은 공개 업로드하지 않는다. 아래 문서는 이전 날짜의 **연구 이력**이며 최신 선택은 위 허브를 우선한다.
+
+---
+
 # Machine Learning 팀 프로젝트
 
 ## 최종 모델 선정 변경 — 2026-11-28 사용자 승인

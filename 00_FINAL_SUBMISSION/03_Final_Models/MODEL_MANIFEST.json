@@ -1,0 +1,116 @@
+{
+  "source_commit": "464b94ae5350ab4d187713c0581ccb4046933303",
+  "models": {
+    "ExtraTrees_Normal": {
+      "checkpoint": "models/ExtraTrees_Normal.joblib",
+      "sha256": "fb3078289170e8a9ed408afdfb3af3b7ce9a386911ad03e31f1b16b928a2c122",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15100557838,
+      "source_archive_sha256": "9458f920fe333083af97d75c9f78875ac5b4b8ba80e7633a5190be05b2c6e1d8",
+      "training_rows": 76800,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18666,
+      "training_time_s": 128.62721003100023
+    },
+    "ExtraTrees_Combined": {
+      "checkpoint": "models/ExtraTrees_Combined.joblib",
+      "sha256": "a202c357f56414ce69bf3ceb697ebe02355b0aeb2511c64b5bda7f9ef9386880",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15100094407,
+      "source_archive_sha256": "69eb70f2ef3e2ff37f57edb3be4e2fb3f3a1da5dfac62c768d3f4c975937b7eb",
+      "training_rows": 79360,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18660,
+      "training_time_s": 135.17971690100012
+    },
+    "HGB_Combined": {
+      "checkpoint": "models/HGB_Combined.joblib",
+      "sha256": "e9567d6380a6d862c04130761ec7391d9ed1f5e37057f0819b1ae037fcd68523",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15099584030,
+      "source_archive_sha256": "6f875a9ca4676d8d25ec321623975c1c967ee6177b2d35e9abd5c5c0edbabaab",
+      "training_rows": 79360,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18865,
+      "training_time_s": 1170.1850504179997
+    },
+    "HGB_Normal": {
+      "checkpoint": "models/HGB_Normal.joblib",
+      "sha256": "91e16e72ba3ac23f6ff2db6fdd8b07cd0e6a4dfe394f9ce2bdc86b75eb06dd65",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15098894622,
+      "source_archive_sha256": "8ba87533ac817c5eccf7ac6b8d0723bf936e68d8ff6a8e25658003022c76ffa6",
+      "training_rows": 76800,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18873,
+      "training_time_s": 1496.263333715
+    },
+    "KNN_Normal": {
+      "checkpoint": "models/KNN_Normal.joblib",
+      "sha256": "acc71b0c47ebda7838560acca0bae80182b6fbaa334267ad961a134e06d4f439",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15097457431,
+      "source_archive_sha256": "692f6856c44c249c7204ab7b301376a58836bf1e2bd12643f1a6803bb93dcec7",
+      "training_rows": 107520,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18851,
+      "training_time_s": 29.509384854000018
+    },
+    "MLP_Normal": {
+      "checkpoint": "models/MLP_Normal.joblib",
+      "sha256": "ede6e97f833e856830102930d4e7bc3defffec103faa5dcf03153d839ef4f4b1",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15096936692,
+      "source_archive_sha256": "7f706d27fd6acc2772272424a5c1c2ec22fba494cf9d92def00196e7a04ba16a",
+      "training_rows": 76800,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18551,
+      "training_time_s": 110.267769309
+    },
+    "SVC_Normal": {
+      "checkpoint": "models/SVC_Normal.joblib",
+      "sha256": "ab1f45d537c2a79d85f7c619a90bf209a9954c2efbcca056398993f6b9c19021",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15096664798,
+      "source_archive_sha256": "f0d115db75ead1ade72b1cf410f23beafe9d0c18854e76ab98c2c2133cc33216",
+      "training_rows": 76800,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18983,
+      "training_time_s": 153.752271453
+    },
+    "MLP_Combined": {
+      "checkpoint": "models/MLP_Combined.joblib",
+      "sha256": "d063ac9c35e6037275c467b205349e6353c2ea7b719fcfaab8fdebb05a6786c9",
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15096309283,
+      "source_archive_sha256": "8fe128ca3dda4718e246e63e7546f6ebf1c7039a6678370c2b62afe68d4f35b1",
+      "training_rows": 79360,
+      "source": "2026-11-26 frozen model unchanged",
+      "official_dev_correct": 18635,
+      "training_time_s": 72.724437416
+    },
+    "SVC_Combined": {
+      "checkpoint": "models/SVC_Combined.joblib",
+      "sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
+      "source": "2026-11-30 approved replacement",
+      "training_rows": 82080,
+      "official_dev_correct": 19018,
+      "source_run_id": 46333466076,
+      "source_artifact_id": 15339815595,
+      "source_artifact_note": "exact selected checkpoint"
+    },
+    "KNN_Combined": {
+      "checkpoint": "models/KNN_Combined.joblib",
+      "sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
+      "source": "2026-11-30 approved replacement",
+      "training_rows": 113920,
+      "official_dev_correct": 18866,
+      "source_run_id": 45777648203,
+      "source_artifact_id": 15097432745,
+      "source_artifact_note": "frozen source checkpoint used for PCA/adaptive packaging"
+    }
+  },
+  "original_test_used": false,
+  "professor_test_used": false,
+  "public_binary_deployment": false
+}

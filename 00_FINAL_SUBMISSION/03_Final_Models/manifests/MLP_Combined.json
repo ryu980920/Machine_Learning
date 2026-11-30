@@ -1,0 +1,126 @@
+{
+  "model": "MLP_Combined",
+  "training_rows": 79360,
+  "training_prepare_s": 8.605451291999998,
+  "fit_s": 64.118986124,
+  "training_time_s": 72.724437416,
+  "checkpoint_sha256": "d063ac9c35e6037275c467b205349e6353c2ea7b719fcfaab8fdebb05a6786c9",
+  "checkpoint_bytes": 3082035,
+  "config": {
+    "memory": null,
+    "steps": [
+      [
+        "scale_0_1",
+        "PixelScaler255()"
+      ],
+      [
+        "model",
+        "MLPClassifier(batch_size=128, hidden_layer_sizes=(256,), random_state=42)"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "scale_0_1": "PixelScaler255()",
+    "model": "MLPClassifier(batch_size=128, hidden_layer_sizes=(256,), random_state=42)",
+    "model__activation": "relu",
+    "model__alpha": 0.0001,
+    "model__batch_size": 128,
+    "model__beta_1": 0.9,
+    "model__beta_2": 0.999,
+    "model__early_stopping": false,
+    "model__epsilon": 1e-08,
+    "model__hidden_layer_sizes": [
+      256
+    ],
+    "model__learning_rate": "constant",
+    "model__learning_rate_init": 0.001,
+    "model__max_fun": 15000,
+    "model__max_iter": 200,
+    "model__momentum": 0.9,
+    "model__n_iter_no_change": 10,
+    "model__nesterovs_momentum": true,
+    "model__power_t": 0.5,
+    "model__random_state": 42,
+    "model__shuffle": true,
+    "model__solver": "adam",
+    "model__tol": 0.0001,
+    "model__validation_fraction": 0.1,
+    "model__verbose": false,
+    "model__warm_start": false
+  },
+  "augmentation": {
+    "method": "scale30_stroke28",
+    "requested_ratio": 0.3,
+    "actual_ratio": 0.29986979166666666,
+    "n_aug": 23030,
+    "n_stroke_changed": 20012,
+    "n_stroke_rejected": 3018,
+    "official_train_rows": 76800
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "threads": 2,
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "scikit-image": "0.26.0",
+      "joblib": "1.5.3",
+      "opencv-python-headless": "4.13.0.92"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "prefix": "libgomp",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libopenblas",
+        "filepath": "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/opencv_python_headless.libs/libopenblasp-r0-59ffcd50.3.15.so",
+        "version": "0.3.15",
+        "threading_layer": "pthreads",
+        "architecture": "Zen"
+      }
+    ]
+  },
+  "warnings": [],
+  "validation_loaded_during_fit": false,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "official_dev_accuracy": 0.9705729166666667,
+  "official_dev_correct": 18635
+}
