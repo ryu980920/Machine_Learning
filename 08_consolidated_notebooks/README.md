@@ -1,3 +1,5 @@
+> **2026-11-30 최종 모델 교체 승인:** SVC Combined = Geometry 5% + SW1.5 (94.921875%, 1215/1280); KNN Combined = PCA160 + selective Adaptive KNN K7 (92.578125%, 1185/1280). 나머지 8개 유지. [현재 선정 Manifest](https://github.com/ryu980920/Machine_Learning/blob/main/07_fine_tuning/05_final_models/CURRENT_FINAL_MODEL_SELECTION.json) · [교체 근거 및 실측 로그](https://github.com/ryu980920/Machine_Learning/tree/main/07_fine_tuning/05_final_models/approved_20261130/EXP-FT-FINAL-APPROVAL-20261130.md) · [신규 추론 코드/Notebook](https://github.com/ryu980920/Machine_Learning/tree/main/07_fine_tuning/05_final_models/approved_20261130). 기존 아래 내용과 수치는 1차/11월 26일의 역사적 자료이며 현재 선정이 아니다.
+
 # 연구 목적별 통합 Notebook
 
 기존 180개 원본 코드의 주제별 55개 Notebook과 최종 모델별 10개 학습·추론 Notebook. 원본 경로/커밋/해시 및 로그 유지. 2차 Fine-Tuning 제외.

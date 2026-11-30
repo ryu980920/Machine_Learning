@@ -1,0 +1,15 @@
+{
+  "source_checkpoint_sha256": "ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9",
+  "KNN_Combined": {
+    "sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
+    "bytes": 70180842,
+    "packaging_s": 9.441454437000175
+  },
+  "SVC_Combined": {
+    "sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
+    "bytes": 45286717
+  },
+  "private_evaluation_images_included": false,
+  "original_test_used": false,
+  "professor_test_used": false
+}

@@ -1,0 +1,28 @@
+{
+  "KNN_Combined": {
+    "checkpoint_sha256": "bfedb56e194be82c89bf1e60bc19e77914f911724b9254897caa83624390c64f",
+    "development_n": 1280,
+    "correct": 1185,
+    "accuracy": 0.92578125,
+    "macro_precision": 0.928710187921084,
+    "macro_recall": 0.92578125,
+    "macro_f1": 0.9257098132035294,
+    "confusion_matrix_exact_match": true,
+    "runtime_s_including_model_load": 9.095520107000084,
+    "scope": "new serialized package inference; prior development set, not independent test"
+  },
+  "SVC_Combined": {
+    "checkpoint_sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
+    "development_n": 1280,
+    "correct": 1215,
+    "accuracy": 0.94921875,
+    "macro_precision": 0.9503508245825103,
+    "macro_recall": 0.9492187500000001,
+    "macro_f1": 0.9490099593880545,
+    "confusion_matrix_exact_match": true,
+    "batch_cached_features": true,
+    "single_raw_smoke_n": 16,
+    "single_raw_smoke_mismatches": 0,
+    "scope": "new serialized package batch replay with verified cached features; 16 raw single-image smoke; initial full raw single-image replay exceeded execution limit; prior Round4 full matched timing remains evidence"
+  }
+}
