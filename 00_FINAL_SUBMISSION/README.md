@@ -13,3 +13,7 @@
 | 원본 전체 인벤토리 | [07_Experiment_Index](07_Experiment_Index/README.md) · [MASTER_MANIFEST.csv](MASTER_MANIFEST.csv) |
 
 공개 자료 ZIP은 [Actions](https://github.com/ryu980920/Machine_Learning/actions)에서 패키징하며, 팀 내부 10개 가중치와 비공개 1280장 평가 원본은 별도 전달한다. 438장 원본 및 최종 팀 보고서/PPT는 미확보. 새 전체 학습/독립 Test는 하지 않는다. 원본 4,849개 경로 유지; Extra Trees 과거 고정 커밋 별도 색인. 같은 파일의 복사본은 원본 git blob에 연결하고 변경 발생 시 manifest를 갱신한다.
+
+## 다운로드 및 최종 검증
+
+[ZIP 다운로드 안내](DOWNLOADS.md) · [검증 결과](PACKAGING_VERIFICATION.json) · [정리 작업 로그](07_Experiment_Index/EXP-REORG-20261130.md). 공개 자료 패키징 Actions 성공. 팀 내부 가중치와 비공개 데이터는 별도 전달.
