@@ -1,0 +1,21 @@
+{
+  "candidate": "geometry005_SW15",
+  "n_measured_per_model": 6400,
+  "required_per_model": 6400,
+  "completed_blocks": 200,
+  "mean_ms": {
+    "baseline": 23.32412551703125,
+    "geometry005_SW15": 24.081273486875
+  },
+  "increase_pct": 3.24620088882166,
+  "mismatches": {
+    "baseline": 0,
+    "geometry005_SW15": 0
+  },
+  "formal_count_complete": true,
+  "speed_preference_pass": true,
+  "sessions": [
+    "1a055121dd54422fae4b355784b42533"
+  ],
+  "independent_of_other_local_workload": "operator must record"
+}

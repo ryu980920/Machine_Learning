@@ -1,0 +1,15 @@
+{
+  "session": "1a055121dd54422fae4b355784b42533",
+  "repeat": 4,
+  "start": 800,
+  "n": 32,
+  "sum_ms": {
+    "baseline": 853.523344,
+    "geometry005_SW15": 970.636733
+  },
+  "mismatches": {
+    "baseline": 0,
+    "geometry005_SW15": 0
+  },
+  "end_to_end_batch1": true
+}

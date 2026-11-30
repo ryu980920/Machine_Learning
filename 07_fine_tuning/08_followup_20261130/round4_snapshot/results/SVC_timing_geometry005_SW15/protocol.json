@@ -1,0 +1,29 @@
+{
+  "dataset_sha256": "73de49ac0a0e05eba5099a0a8c31b332ac8abec3fd7eebbc69eb875210770f31",
+  "baseline_sha256": "b352a6bf7acfb3c64d6a790ae13b2bf3394ae48077f1e097811c73123b234d37",
+  "candidate_sha256": "c0840adebd8a28c33b542f3f55f20619dbf62fbe29422f8d3e26107cc9e34727",
+  "candidate": "geometry005_SW15",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "scikit-image": "0.26.0",
+    "joblib": "1.5.3"
+  },
+  "python": "3.13.5",
+  "threads": 2,
+  "n": 1280,
+  "repeats": 5,
+  "block": 32,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "baseline_kind": "C2_G2 retrained; development and official correct count reproduced"
+}
