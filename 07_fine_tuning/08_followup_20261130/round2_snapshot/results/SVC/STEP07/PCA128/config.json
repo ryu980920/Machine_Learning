@@ -1,0 +1,12 @@
+{
+  "C": 2,
+  "gamma_multiplier": 2,
+  "handmade_weight": 1.0,
+  "target_weight": 1.0,
+  "historical_pilot_promotion_override": false,
+  "pca_dims": 128,
+  "explained_variance": 0.9347597360610962,
+  "gamma": 4.809561729431152,
+  "training_rows": 82080,
+  "dims": 128
+}

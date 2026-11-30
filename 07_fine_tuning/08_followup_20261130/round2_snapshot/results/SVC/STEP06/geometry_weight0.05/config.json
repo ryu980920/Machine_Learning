@@ -1,0 +1,13 @@
+{
+  "C": 2,
+  "gamma_multiplier": 2,
+  "handmade_weight": 1.0,
+  "target_weight": 1.0,
+  "historical_pilot_promotion_override": false,
+  "geometry_weight": 0.05,
+  "geometry_features": 6,
+  "feature_dtype": "float64",
+  "gamma": 2.5624855604599444,
+  "training_rows": 82080,
+  "dims": 1114
+}
