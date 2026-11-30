@@ -1,0 +1,57 @@
+name: FT2 remaining isolated SVC full fits
+on:
+  push:
+    branches: [exp/ft2-resumable-full-20261130]
+    paths: ['.github/workflows/ft2-resumable-full.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ft2-resumable-full-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  full-fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        case: ['C2G2_SW1.5', 'C2G2_SW1.5_TW2', 'geometry_weight0.05', 'targeted_aspect_100_per_class']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install frozen runtime
+        run: pip install -r 05_model_optimize/MLP/Normal/scripts/EXP007_requirements.txt pandas==2.2.3 threadpoolctl==3.6.0
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 45775698001
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: final-validation-development-sources
+          path: ${{ runner.temp }}/bench/development
+      - name: Restore audited training sources
+        run: |
+          mkdir -p "$RUNNER_TEMP/bench/sources"
+          tar -xzf "$RUNNER_TEMP/bench/development/main_source.tar.gz" -C "$RUNNER_TEMP/bench/sources"
+          tar -xzf "$RUNNER_TEMP/bench/development/extra_trees_source.tar.gz" -C "$RUNNER_TEMP/bench/sources"
+          test ! -e "$RUNNER_TEMP/bench/handmade_validation_1280.npz"
+          cat "$RUNNER_TEMP/bench/development/source_audit.json"
+          python -m py_compile 07_fine_tuning/08_followup_20261130/runner/fit_remaining.py
+      - name: Full fit and atomic checkpoint
+        env:
+          BENCH_ROOT: ${{ runner.temp }}/bench
+        run: |
+          mkdir -p "$RUNNER_TEMP/result"
+          set -o pipefail
+          python -u 07_fine_tuning/08_followup_20261130/runner/fit_remaining.py --case '${{ matrix.case }}' --out "$RUNNER_TEMP/result" 2>&1 | tee "$RUNNER_TEMP/result/console.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ft2-fit-${{ matrix.case }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
