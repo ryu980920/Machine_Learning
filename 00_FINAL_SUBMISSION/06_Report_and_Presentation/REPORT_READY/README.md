@@ -17,4 +17,8 @@
 | 작성 가이드 | [10_Report_Presentation](10_Report_Presentation/) |
 | 원본 추적 | [EVIDENCE_MANIFEST.csv](EVIDENCE_MANIFEST.csv) |
 
-검증: 고정 원본 커밋·blob SHA 기반 복사. 원본 그림의 시각 적합성, 모든 개별 실험 CSV와 문장 간 대조는 별도. 비공개 가중치/1280장/438장 원본 신규 공개 없음. 최종 보고서/PPT 본문 미확정. 11/30 승인 모델 변경 없음.
+검증: 고정 원본 커밋·blob SHA 기반 복사. 68/68 복사본 SHA 검증, PNG 22개 실제 열람, 최신 SVG 7종 숫자 일치 확인. 전체 개별 실험 CSV 전수 대조는 별도. 비공개 가중치/1280장/438장 원본 신규 공개 없음. 최종 보고서/PPT 본문 미확정. 11/30 승인 모델 변경 없음.
+
+## 보고서 작성 전 확인
+
+[Fig 사용 가이드](10_Report_Presentation/FIGURE_GUIDE.md) · [검증 기록 및 주의사항](10_Report_Presentation/VERIFICATION_20261130.md). 원본 Fig 정량 인용 보류 항목 및 발표용 대안 SVG 4종 포함.
