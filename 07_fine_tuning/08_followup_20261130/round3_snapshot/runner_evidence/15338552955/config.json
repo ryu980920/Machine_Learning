@@ -1,0 +1,21 @@
+{
+  "condition": "C2G2_SW1.5_TW2",
+  "step": "STEP09",
+  "C": 2.0,
+  "gamma_multiplier": 2.0,
+  "handmade_weight": 1.5,
+  "target_weight": 2.0,
+  "geometry_weight": null,
+  "aspect_augmentation": false,
+  "seed": 42,
+  "threads": 2,
+  "private_development_used": false,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false,
+  "gamma": 2.5654337406158447,
+  "training_rows": 82080,
+  "dims": 1108,
+  "dtype": "float32",
+  "training_prepare_s": 10.986893509000026
+}

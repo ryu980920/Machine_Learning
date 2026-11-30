@@ -1,0 +1,25 @@
+{
+  "session": "f75a5138f1a44c69a71625e2034a64da",
+  "repeat": 1,
+  "start": 64,
+  "n": 32,
+  "mean_ms": {
+    "baseline": 126.84552775,
+    "PCA128": 15.153478687499998,
+    "PCA160": 20.75356278125,
+    "PCA160_adaptive_0.65_K7": 19.1180738125
+  },
+  "sum_ms": {
+    "baseline": 4059.056888,
+    "PCA128": 484.91131799999994,
+    "PCA160": 664.114009,
+    "PCA160_adaptive_0.65_K7": 611.778362
+  },
+  "mismatches": {
+    "baseline": 0,
+    "PCA128": 0,
+    "PCA160": 0,
+    "PCA160_adaptive_0.65_K7": 0
+  },
+  "end_to_end_batch1": true
+}

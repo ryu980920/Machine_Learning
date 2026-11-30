@@ -1,0 +1,52 @@
+{
+  "correct": 1184,
+  "accuracy": 0.925,
+  "macro_precision": 0.9274461366171993,
+  "macro_recall": 0.925,
+  "macro_f1": 0.9248607538819231,
+  "class_correct": {
+    "0": 75,
+    "1": 78,
+    "2": 78,
+    "3": 71,
+    "4": 79,
+    "5": 74,
+    "6": 72,
+    "7": 71,
+    "8": 72,
+    "9": 74,
+    "A": 77,
+    "B": 62,
+    "C": 71,
+    "D": 74,
+    "E": 78,
+    "F": 78
+  },
+  "target_correct": 207,
+  "family": "SVC",
+  "condition": "FT3-SVC-PILOT-GEOM-stroke",
+  "scope": "NEW_STRATIFIED_PILOT_8528_BASE",
+  "pilot_gate": false,
+  "training_rows": 8528,
+  "dims": 1111,
+  "params": {
+    "weight": 0.05,
+    "feature_indices": [
+      3,
+      4,
+      5
+    ]
+  },
+  "fit_s": 11.91555802899984,
+  "batched_predict_s": 4.330419760000041,
+  "baseline_correct": 1184,
+  "corrected": 0,
+  "regressed": 0,
+  "official_status": "not run: pilot only",
+  "seed": 42,
+  "threads": 2,
+  "original_test_used": false,
+  "professor_test_used": false,
+  "automatic_adoption": false,
+  "concurrent_local_eval_possible": true
+}

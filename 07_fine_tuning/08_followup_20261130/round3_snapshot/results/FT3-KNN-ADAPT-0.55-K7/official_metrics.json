@@ -1,0 +1,30 @@
+{
+  "correct": 18864,
+  "accuracy": 0.9825,
+  "macro_precision": 0.9825077580153464,
+  "macro_recall": 0.9824420464305272,
+  "macro_f1": 0.9824270166870397,
+  "class_correct": {
+    "0": 1167,
+    "1": 1337,
+    "2": 1180,
+    "3": 1210,
+    "4": 1131,
+    "5": 1069,
+    "6": 1174,
+    "7": 1228,
+    "8": 1152,
+    "9": 1167,
+    "A": 1190,
+    "B": 1176,
+    "C": 1185,
+    "D": 1149,
+    "E": 1173,
+    "F": 1176
+  },
+  "target_correct": 3510,
+  "n": 19200,
+  "official_gate": true,
+  "method": "sklearn exact neighbors; adaptive vote rule",
+  "elapsed_s": 0.010280853000040224
+}

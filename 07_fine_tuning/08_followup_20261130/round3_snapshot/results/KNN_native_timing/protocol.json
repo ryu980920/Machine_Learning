@@ -1,0 +1,34 @@
+{
+  "dataset_sha256": "73de49ac0a0e05eba5099a0a8c31b332ac8abec3fd7eebbc69eb875210770f31",
+  "checkpoint_sha256": "ff046fffafc27cf19bb0a3e6a997b55c2af42b9494c556d6851c3ea06a5df6d9",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "scikit-image": "0.26.0",
+    "joblib": "1.5.3"
+  },
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "threads": 2,
+  "python": "3.13.5",
+  "n": 1280,
+  "repeats": 5,
+  "block": 32,
+  "models": [
+    "baseline",
+    "PCA128",
+    "PCA160",
+    "PCA160_adaptive_0.65_K7"
+  ],
+  "seed": 42,
+  "adaptive_rule": "PCA160, target-related, confidence<.65,k7",
+  "original_test_used": false,
+  "professor_test_used": false
+}

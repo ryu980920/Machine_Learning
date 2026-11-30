@@ -1,0 +1,2 @@
+# Round3 evidence package
+`ROUND3_REPORT.md`, `summary.csv`, `results/`, `logs/`, `code/`, `runner_evidence/`. All files are aggregate results, reproducible scripts, and training manifests; private pixels, per-image predictions, training arrays and model binaries excluded. Original Test and professor Test unused. To privately rerun use the original evaluation kit, verified training and checkpoint archives in the prior private directory. Runner checkpoints available in GitHub Actions run 46332316382. New combination run 46333466076. Selection unchanged.

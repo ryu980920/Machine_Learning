@@ -1,0 +1,33 @@
+{
+  "correct": 19020,
+  "accuracy": 0.990625,
+  "macro_precision": 0.9906326392411577,
+  "macro_recall": 0.9906244390685455,
+  "macro_f1": 0.9906231690232115,
+  "class_correct": {
+    "0": 1172,
+    "1": 1339,
+    "2": 1183,
+    "3": 1215,
+    "4": 1157,
+    "5": 1078,
+    "6": 1177,
+    "7": 1240,
+    "8": 1155,
+    "9": 1174,
+    "A": 1194,
+    "B": 1182,
+    "C": 1191,
+    "D": 1188,
+    "E": 1186,
+    "F": 1189
+  },
+  "target_correct": 3561,
+  "n": 19200,
+  "official_gate": true,
+  "method": "vectorized RBF OVO, native full development and 640 official subset cross-check",
+  "native_dev_match": 1280,
+  "native_official_subset_match": 640,
+  "min_abs_pairwise_margin": 3.623627642113103e-07,
+  "elapsed_s": 22.879826675000004
+}
