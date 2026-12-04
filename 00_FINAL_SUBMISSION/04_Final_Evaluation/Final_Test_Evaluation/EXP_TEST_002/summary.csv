@@ -1,0 +1,2 @@
+model,dataset,n,correct,accuracy,macro_precision,macro_recall,macro_f1,historical_fit_s,historical_total_training_s,mean_ms,median_ms,p95_ms,timing_unique_n,timing_calls,timing_repeats,converted_binary_rows
+SVC_Combined_Round2,Professor_Test2_fix,10877,10139,0.9321504091201618,0.9326116977126089,0.932142451052586,0.9320263310158099,340.180258894,,13.23047023125,12.9278895,15.7195148,128,640,5,2373
