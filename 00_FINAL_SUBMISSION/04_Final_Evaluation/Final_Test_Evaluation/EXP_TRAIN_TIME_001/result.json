@@ -1,0 +1,22 @@
+{
+  "experiment": "EXP_TRAIN_TIME_001",
+  "status": "incomplete_timeout",
+  "original_training_artifact_access": "HTTP 404; reconstructed from SHA-verified public originals and professor round1",
+  "training_rows": 90782,
+  "feature_dimensions": 1114,
+  "professor_train_rows": 8702,
+  "professor_holdout_rows": 2175,
+  "source_reconstruction_s": 22.194231710000054,
+  "augmentation_s": 1.1811918000000787,
+  "split_overlap_s": 4.8539207129999795,
+  "partial_features_rows": 7680,
+  "feature_extraction_total_s": null,
+  "new_fit_s": null,
+  "new_total_training_s": null,
+  "original_fit_s": 340.180258894,
+  "completed_full_repeats": 0,
+  "execution_limit_s": 200,
+  "test2_used": false,
+  "original_checkpoint_sha256_after": "d26a54270e10f2eebdd7236673fbb5e3701ab9c393f55630fc8491fc63768ddd",
+  "note": "Execution terminated during feature extraction. 7680 contiguous nonzero rows verified in partial memmap; no complete feature time or fit measured. No extrapolation. Partial private feature cache removed after audit. Do not sum current partial measurements and historical fit as measured total."
+}
